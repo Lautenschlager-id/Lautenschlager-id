@@ -70,7 +70,7 @@ Welcome to the corner of the internet belonging to a developer who just likes bu
 
 
 <p align="center">
-  <img src="https://s04.flagcounter.com/countxl/bQDm/bg_122025/txt_FFFFFF/border_0082BF/columns_9/maxflags_255/viewers_3/labels_1/pageviews_1/flags_1/percent_0" alt="Flag counter" />
+  <img src="https://s04.flagcounter.com/countxl/bQDm/bg_122025/txt_FFFFFF/border_0082BF/columns_8/maxflags_255/viewers_3/labels_1/pageviews_1/flags_1/percent_0" alt="Flag counter" />
 </p>
 
 <p align="center">
